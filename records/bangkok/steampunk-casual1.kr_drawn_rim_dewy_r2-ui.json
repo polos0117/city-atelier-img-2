@@ -1,0 +1,143 @@
+{
+ "atelier": "city",
+ "card": "bangkok",
+ "slot": "casual1",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "bangkok_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "crinkle_silk",
+   "acc": "earrings",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "bangkok_songkran",
+  "ofam": "resort",
+  "item": "palazzo_bandeau",
+  "posture": "stand",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "v_sign",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "c_bangkok_water_ambush",
+  "season": "songkran",
+  "cityWeather": "blazing_heat",
+  "depth": "deep",
+  "view": "foreground",
+  "color": "denim",
+  "lifeMust": true,
+  "expr": "playful",
+  "preset": "vsign_close",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "bangkok_steampunk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+ "prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a festival street on New Year's day in the blazing April sun — crowds splashing each other with brass pump-squirters and bowls of water, everyone drenched, striped awnings dripping and sparkling arcs of water in the air.\nAround her, as her world makes them: a polished brass pump-squirter full of cool water; a strung garland of white jasmine buds and rosebuds fastened with a little brass bead; a corked glass bottle in a wicker sleeve.\nEVENT — the picture is about this instant, caught mid-way: at the new-year water festival a bowl of water has just come arcing at her from the crowd — she is ducking behind her own raised bowl with a playful grin, ready to throw back.\nSeason: Songkran days — the Thai New Year in mid-April, at the height of the heat, when the whole city takes to the streets to splash each other with water.\nWeather: a blazing hot day — fierce sun, heavy humid air and white glare, everyone keeping to the shade.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: wide-leg palazzo trousers with a bandeau top and a wide-brimmed straw hat — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with lightly crinkled silk and delicate drop earrings, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera slightly below, looking up at her; the space runs far back behind her, its lines receding into the distance; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: asymmetric grin with teeth just showing, one brow raised, eyes narrowed with amusement. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass wrench with a little pressure gauge set into its handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus; the people around her belong to the same event and react to it — the whole street is splashing and cheering — sized for their distance, never posing beside her or facing the camera. Natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-01",
+ "record": "records/bangkok/steampunk-casual1.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "bangkok",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 1,
+  "scenes": {
+   "bangkok": {
+    "era": "now",
+    "place": "bangkok_songkran",
+    "ofam": "resort",
+    "treeV": 2,
+    "prop": "",
+    "preset": "vsign_close",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "v_sign",
+    "left": "",
+    "legs": "",
+    "gaze": "camera",
+    "item": "palazzo_bandeau",
+    "expr": "playful",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "lifeMust": true,
+    "color": "denim",
+    "ostyle": {
+     "material": "crinkle_silk",
+     "acc": "earrings",
+     "pattern": "plain"
+    },
+    "event": "c_bangkok_water_ambush",
+    "time": "commute_pm",
+    "depth": "deep",
+    "view": "foreground",
+    "season": "songkran",
+    "cityWeather": "blazing_heat",
+    "turn": "left"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "be7dbdc0fd0dffaa39923efa0b28ff673216e75069c807da6288a9a3a73a8a16",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original PNG retained in deliverable, repository stores WebP only.",
+  "ref_sha256": "32b19afc6a34a0e6d457f5a1441b396809e3e779329b6167dc7201f67b13f974"
+ },
+ "execution": "city-bangkok-steampunk-fe423",
+ "imported": "2026-12-02",
+ "acceptance": "User authorized final images, records and automatic registration; selected candidate 5.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "be7dbdc0fd0dffaa39923efa0b28ff673216e75069c807da6288a9a3a73a8a16",
+  "passed": true,
+  "anatomy": "ok",
+  "observations": [
+   "One adult Thai woman is primary subject; natural joined arms and hands.",
+   "Face and brown braid match selected reference.",
+   "Size matches requested output.",
+   "Scene reads as brass and gaslamp fantasy.",
+   "Festival crowd is supporting background; water-bowl reaction visible.",
+   "Wide trousers interpreted as split flowing cloth."
+  ]
+ }
+}
