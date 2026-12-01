@@ -1,0 +1,83 @@
+{
+ "atelier": "city",
+ "card": "bangkok",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "bangkok_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "repair_kiosk",
+  "ofam": "everyday",
+  "posture": "lean_counter",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "a lane-side steam-cab workshop of her steam city on a warm evening — a gleaming brass three-wheeled steam-cab with a striped canopy parked half inside with its boiler panel open, polished tools hung in rows above the workbench, gas lamps coming on along the lane and soft white steam curling",
+  "ownProp": "a polished brass wrench with a little pressure gauge set into its handle",
+  "depth": "flat",
+  "expr": "sensual",
+  "preset": "counter_work",
+  "prop": "0",
+  "outfit": "a steam-cab mechanic look fitted to her body — a cropped waistcoat-jacket of striped orange, green and gold canopy cloth with polished brass buttons over a fitted bandeau top, a slim tool belt, high-waisted shorts, fingerless leather gloves, three brass spire hairpins and laced ankle boots",
+  "scene": "she is the lane's steam-cab mechanic, bent over the workbench fitting a polished brass valve into a little steam engine with both hands, a finished cab waiting outside for its evening run",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": []
+ },
+ "file": "bangkok_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult Thai woman — the personification of Bangkok — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Bangkok as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: a lane-side steam-cab workshop of her steam city on a warm evening — a gleaming brass three-wheeled steam-cab with a striped canopy parked half inside with its boiler panel open, polished tools hung in rows above the workbench, gas lamps coming on along the lane and soft white steam curling\nOutfit: a steam-cab mechanic look fitted to her body — a cropped waistcoat-jacket of striped orange, green and gold canopy cloth with polished brass buttons over a fitted bandeau top, a slim tool belt, high-waisted shorts, fingerless leather gloves, three brass spire hairpins and laced ankle boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing at a work surface, upper body leaning slightly forward over it, hips back and weight on both feet.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters toward the camera; camera at her eye level; a wall or backdrop of the place close behind her.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a polished brass wrench with a little pressure gauge set into its handle in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nEXPRESSION: heavy-lidded eyes, lips slightly parted and relaxed, brow smooth.\nScene note: she is the lane's steam-cab mechanic, bent over the workbench fitting a polished brass valve into a little steam engine with both hands, a finished cab waiting outside for its evening run\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass wrench with a little pressure gauge set into its handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-01",
+ "record": "records/bangkok/steampunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "증기 툭툭(삼륜 택시) 기관사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "32b19afc6a34a0e6d457f5a1441b396809e3e779329b6167dc7201f67b13f974",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "2233a7766bbc6fcf4d0e23cd577afd36a5bc5493b876cee99031da92e932043b",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "Original dimensions retained; user explicitly accepted 1254x1254."
+ },
+ "execution": "city-bangkok-steampunk-fe423",
+ "imported": "2026-12-02",
+ "acceptance": "User selected world 5 and authorized ordinary main update; 1254x1254 explicitly accepted.",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "2233a7766bbc6fcf4d0e23cd577afd36a5bc5493b876cee99031da92e932043b",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Same adult woman, brown braided hair, naturally joined arms; no conspicuous extra limbs.",
+   "No visible logo, watermark or frame border.",
+   "Workshop, steam three-wheeler and gauge wrench show dedicated mechanic occupation.",
+   "Some orange-green reference costume motifs and spire hairpins return despite off-duty exclusion.",
+   "1254x1254 original kept under user size approval."
+  ],
+  "cause": "Scene or finish departures recorded; retained without regeneration as project workflow directs."
+ }
+}
