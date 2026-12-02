@@ -1,0 +1,133 @@
+{
+ "atelier": "city",
+ "card": "prague",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "cyberpunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "prague_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "layer": "sheer_robe",
+   "acc": "hair_ribbon"
+  },
+  "era": "now",
+  "place": "spa_lounge",
+  "ofam": "lingerie",
+  "item": "lg_sheer_mesh_dress",
+  "posture": "recline",
+  "support": "back_lounger",
+  "frame": "three_quarter",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "behind_head",
+  "left": "natural",
+  "use": "",
+  "legs": "knee_up",
+  "gaze": "camera",
+  "turn": "front",
+  "time": "commute_am",
+  "season": "spring",
+  "color": "neon",
+  "expr": "gentle",
+  "preset": "recline_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": []
+ },
+ "file": "prague_cyberpunk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Czech woman — the personification of Prague — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Prague as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Prague with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a quiet spa lounge of robes, herbal tea and dim lamps\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work.\nOutfit: a lingerie set under a fine sheer mesh slip dress, the set fully opaque beneath — in one fluorescent neon colour such as neon lime, hot pink or electric blue; the outfit colour reads clearly at first glance; styled with a sheer chiffon robe falling open over it and a silk ribbon tied in her hair, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: reclining on her back.\nSUPPORT: the lounger supports her back and head.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; head facing the camera straight on, both ears about equally visible; camera directly above her, looking straight down; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right arm bends behind her head, the hand cradling the back of her head, her elbow raised beside her head — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty.\nLEGS: one knee drawn up, the other leg resting flat.\nGAZE: she looks into the camera.\nEXPRESSION: softly lowered brows, warm relaxed eyes, faint closed-lip smile, no tension anywhere.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a carved wooden marionette control bar strung with glowing ultraviolet threads that run down to a small dancing marionette of light — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+ "date": "2026-12-02",
+ "record": "records/prague/cyberpunk-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "prague",
+  "out": "casual",
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "prague": {
+    "era": "now",
+    "place": "spa_lounge",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "recline_top",
+    "use": "",
+    "posture": "recline",
+    "support": "back_lounger",
+    "frame": "three_quarter",
+    "body": "front",
+    "head": "tilt",
+    "camera": "top",
+    "right": "behind_head",
+    "left": "natural",
+    "legs": "knee_up",
+    "gaze": "camera",
+    "item": "lg_sheer_mesh_dress",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "neon",
+    "ostyle": {
+     "layer": "sheer_robe",
+     "acc": "hair_ribbon"
+    },
+    "time": "commute_am",
+    "season": "spring",
+    "turn": "front"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "f246da2f78ce9142ad8002b2125b3ca19c90e6e8ba3372069e5e957b2ba18ae9",
+  "size": [
+   1536,
+   1024
+  ],
+  "stored_size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "a9e25812048512c0faddbc812c292bce8667586fa43d7327d5ba330b8e638c07",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "retries": []
+ },
+ "execution": "city-prague-cyberpunk-b596",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "a9e25812048512c0faddbc812c292bce8667586fa43d7327d5ba330b8e638c07",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "Reclining spa scene, one bent knee and two natural arms.",
+   "Pink layered mesh dress and small puppet charm.",
+   "Face and hair match reference; glossy boots and jewellery carry over.",
+   "No obvious extra or disconnected limbs; intimate areas covered.",
+   "Smoother rendered highlights than the requested visible brush texture."
+  ],
+  "cause": "Reference costume influence or composition drift where described; preserved without regeneration."
+ },
+ "acceptance": "사용자 3번 선택 및 추가 확인 없는 생성·커밋·main 일반 반영 승인"
+}
