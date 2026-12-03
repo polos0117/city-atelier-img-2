@@ -1,0 +1,103 @@
+{
+ "atelier": "city",
+ "card": "sanfrancisco",
+ "slot": "casual90",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "subway_car",
+  "ofam": "everyday",
+  "posture": "stand",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "prop",
+  "left": "prop",
+  "use": "sig_both",
+  "legs": "stand_relaxed",
+  "gaze": "",
+  "own": "steampunk",
+  "placeText": "the open front of a little wooden cable car climbing an impossibly steep street of her steam city on a bright morning — polished brass poles and the long grip lever before her, riders on the running boards, bright-painted wooden houses on both sides and the misty bay with white sails far below",
+  "ownProp": "a long polished brass grip lever with a worn wooden handle",
+  "light": "two_tone",
+  "spot": "low_small",
+  "depth": "deep",
+  "expr": "amused",
+  "preset": "stand_use",
+  "prop": "0",
+  "outfit": "a gripwoman look fitted to her body — a sleeveless waistcoat-corset panelled in honey-varnished wood with brass rail trim, high-waisted work shorts, one large brass gauntlet shaped like a grip lever, a small brass bell at her throat, a coil of braided steel cable at her hip and laced boots",
+  "scene": "she is the gripwoman of the cable car, standing at the grip with both hands on its polished brass lever to take hold of the humming cable beneath the street, ringing the bell as the car starts up the hill",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "bold.gap.2",
+   "sit": "familiar",
+   "lead": "base",
+   "gap": true,
+   "ko": "기분 반전 — 움츠리고 수줍음",
+   "en": "for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful",
+   "expr": "flustered"
+  }
+ },
+ "file": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the open front of a little wooden cable car climbing an impossibly steep street of her steam city on a bright morning — polished brass poles and the long grip lever before her, riders on the running boards, bright-painted wooden houses on both sides and the misty bay with white sails far below\nLight direction: two-colour light — warm indoor light on one side, cool daylight or dusk on the other.\nOutfit: a gripwoman look fitted to her body — a sleeveless waistcoat-corset panelled in honey-varnished wood with brass rail trim, high-waisted work shorts, one large brass gauntlet shaped like a grip lever, a small brass bell at her throat, a coil of braided steel cable at her hip and laced boots, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the right of the frame, so her own right side is toward the camera; camera at her eye level; she is small in the lower part of the frame, the place rising above her; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nRIGHT HAND: her own right hand is in PROP — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand is in PROP — her far arm, on the side away from the camera; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nPROP: with both hands she holds a long polished brass grip lever with a worn wooden handle in both hands in front of her — her own right hand holds one side, her own left hand holds the other side.\nLEGS: weight even on both legs.\nREACTION: for once she shrinks a little, her shoulders drawn in and her chin ducked, suddenly bashful. Her face shape and features stay exactly as in the attached image.\nScene note: she is the gripwoman of the cable car, standing at the grip with both hands on its polished brass lever to take hold of the humming cable beneath the street, ringing the bell as the car starts up the hill\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass hand bell on a turned wooden handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/sanfrancisco/steampunk-casual90.kr_drawn_rim_dewy_r2-ui.json",
+ "own": {
+  "job_ko": "케이블카 그립 조종사",
+  "level": "bold",
+  "example": false
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "a6f25e09a9befa527eb6b457a7b91cd2ada0b598821cfb55754bfbf2dfd62036",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1536,
+    1024
+   ]
+  },
+  "note": "원본 PNG는 올리지 않고 sha256만 남김",
+  "ref_sha256": "78262e8f4ccb0ea723ab476f548924da311057a7167049f827678b4e060d57e6"
+ },
+ "execution": "city-sanfrancisco-steampunk-a17b",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "city-sanfrancisco-steampunk-a17b",
+  "image_sha256": "a6f25e09a9befa527eb6b457a7b91cd2ada0b598821cfb55754bfbf2dfd62036",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "대표컷과 같은 은백색 머리·얼굴·피부·체형을 유지",
+   "자연스럽게 이어진 팔 두 개와 손, 추가 팔다리 없음",
+   "장소의 황동·목재·가스등·유리로 스팀펑크 세계 표현",
+   "은밀한 부위 가림, 로고·워터마크·말풍선 없음",
+   "환경컷의 인물 비중이 계획의 1/3보다 크다",
+   "계획의 한쪽 큰 기계 장갑이 팔 전체 대신 작은 팔목 장식으로 표현됐다"
+  ],
+  "cause": "계획 COMPOSITION·GAZE·WARDROBE와 이미지 모델의 인물 중심 구도 및 참조 장식 유지가 어긋남. 원본 그대로 보존."
+ },
+ "acceptance": "사용자 2026-12-03 대표컷 6번 선택 및 이미지·도감 커밋·main 일반 반영 승인. 강제 push·기존 작업 삭제 제외. 노출검열 사유 임의 재생성 없음."
+}

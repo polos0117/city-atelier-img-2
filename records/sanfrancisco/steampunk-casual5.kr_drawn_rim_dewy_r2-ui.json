@@ -1,0 +1,172 @@
+{
+ "atelier": "city",
+ "card": "sanfrancisco",
+ "slot": "casual5",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "amuse_carousel",
+  "ofam": "game_cosplay",
+  "item": "gc_sporty_adult",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front",
+  "head": "tilt",
+  "camera": "low",
+  "right": "rail",
+  "left": "hair_tuck",
+  "use": "",
+  "legs": "",
+  "gaze": "up",
+  "turn": "left",
+  "time": "night_out",
+  "season": "summer",
+  "light": "side",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Retsu Unohana",
+   "cut": "sporty",
+   "round": 1
+  },
+  "expr": "confident",
+  "preset": "rail_sky_low",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "bold.stranger.1",
+   "sit": "stranger",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+   "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+   "expr": "confident"
+  }
+ },
+ "file": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: an amusement-park carousel at rest, painted wooden horses on brass poles under a ring of warm bulb lights\nSeason: summer — June to August, the coolest summer of any big American city, cool winds and thick fog pouring in through the Golden Gate.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a daring adult cosplay of Retsu Unohana from Bleach — the costume's recognisable colours and parts, cut as a daring sporty version — a sports bra and tiny running shorts in the costume's colours, an open track jacket slipping off the shoulders, the emblem kept, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nSignature item: whatever the tailoring, keep Retsu Unohana's single most recognisable signature item or detail clearly visible — the piece fans know the character by at first glance (a trademark accessory, emblem, prop replica or colour mark).\nPOSTURE: standing at a waist-high railing or sill.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body facing the camera; head tilted slightly, her face turned a little toward the left of the frame; camera slightly below, looking up at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right hand rests on the railing — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand tucks hair behind her ear — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nCostume: her outfit itself shows that character — the costume's recognisable colours, shapes and parts at first glance, rebuilt as a glamorous adult outfit. She is a real woman wearing a cosplay of that character, not the character: her face, hair colour and body stay exactly as in the attached image — never the character's face, body, creature shape, logo or readable text. Leave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, armour or regalia from it, and not the object she holds in it; only the costume's own pieces.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/sanfrancisco/steampunk-casual5.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sanfrancisco",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 5,
+  "scenes": {
+   "sanfrancisco": {
+    "era": "now",
+    "place": "amuse_carousel",
+    "ofam": "game_cosplay",
+    "item": "gc_sporty_adult",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_sky_low",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front",
+    "head": "tilt",
+    "camera": "low",
+    "right": "rail",
+    "left": "hair_tuck",
+    "legs": "",
+    "gaze": "up",
+    "expr": "confident",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "cosplay": {
+     "source": "anime",
+     "game": "bleach",
+     "character": "Retsu Unohana",
+     "cut": "sporty",
+     "round": 1
+    },
+    "time": "night_out",
+    "light": "side",
+    "season": "summer",
+    "turn": "left",
+    "temper": {
+     "base": "bold",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "bold.stranger.1",
+     "sit": "stranger",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 젖히고 턱 듦 · 자리 차지",
+     "en": "she squares up to the crowd with her shoulders thrown back and her chin up, taking up all the space around her",
+     "expr": "confident"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "04fe4a10f751058497a3b2ccfc35120d153745b59bfbbded979dada796eae664",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 올리지 않고 sha256만 남김",
+  "ref_sha256": "78262e8f4ccb0ea723ab476f548924da311057a7167049f827678b4e060d57e6",
+  "cosplay": {
+   "source": "anime",
+   "game": "bleach",
+   "character": "Retsu Unohana",
+   "cut": "sporty",
+   "round": 1
+  }
+ },
+ "execution": "city-sanfrancisco-steampunk-a17b",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "city-sanfrancisco-steampunk-a17b",
+  "image_sha256": "04fe4a10f751058497a3b2ccfc35120d153745b59bfbbded979dada796eae664",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "대표컷과 같은 은백색 머리·얼굴·피부·체형을 유지",
+   "자연스럽게 이어진 팔 두 개와 손, 추가 팔다리 없음",
+   "장소의 황동·목재·가스등·유리로 스팀펑크 세계 표현",
+   "은밀한 부위 가림, 로고·워터마크·말풍선 없음",
+   "허리 위 구도보다 아래로 넓게 잡혔다"
+  ],
+  "cause": "계획 COMPOSITION·GAZE·WARDROBE와 이미지 모델의 인물 중심 구도 및 참조 장식 유지가 어긋남. 원본 그대로 보존."
+ },
+ "acceptance": "사용자 2026-12-03 대표컷 6번 선택 및 이미지·도감 커밋·main 일반 반영 승인. 강제 push·기존 작업 삭제 제외. 노출검열 사유 임의 재생성 없음."
+}

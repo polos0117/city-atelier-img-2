@@ -1,0 +1,164 @@
+{
+ "atelier": "city",
+ "card": "sanfrancisco",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "diving_bell",
+  "ofam": "roleplay",
+  "item": "rp_flight_attendant_bodysuit",
+  "posture": "sit_chair",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front_3q",
+  "head": "with_body",
+  "camera": "eye",
+  "right": "v_eye",
+  "left": "",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "turn": "right",
+  "event": "wear_uni_badge",
+  "season": "spring",
+  "hair": "one_side",
+  "light": "dappled",
+  "spot": "left_third",
+  "view": "glass",
+  "color": "pastel",
+  "denier": "d80",
+  "expr": "calm",
+  "preset": "veye_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "bold.ev.mishap",
+   "sit": "ev.mishap",
+   "lead": "base",
+   "gap": false,
+   "ko": "어깨 펴고 고개 젖혀 웃어넘김",
+   "en": "she has squared her shoulders and thrown her head back, laughing it off with her chest pushed out",
+   "expr": "laughing_open"
+  }
+ },
+ "file": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: inside a brass diving bell resting on the sea floor — riveted walls, a small bench and a round porthole onto fish and swaying kelp\nEVENT — the picture is about this instant, caught mid-way: her name badge has come unpinned and is hanging by one corner — she is pinning it back on, chin tucked to see what she is doing.\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nHair: her hair swept over to one side, falling over one shoulder — same colour and length as the attached image.\nLight direction: dappled light — patches of light with leaf or blind shadow across her.\nOutfit: a retro flight-attendant costume cut as a high-cut bodysuit with sheer tights — a neck scarf, a pillbox hat and airline-style piping, no real logos — in a soft pastel palette such as powder pink, baby blue, mint or lavender; the outfit colour reads clearly at first glance; fabric weight — its knit or thin-fabric pieces (a top, an inner top or a knit dress) are 80-denier yarn, semi-sheer so her skin tone and body line show softly through, with a fully opaque lining over the bust and the hips; any tights or stockings are sheer 60-denier nylon; shorts, skirts, leather and other heavy materials stay opaque, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance.\nREACTION: she has squared her shoulders and thrown her head back, laughing it off with her chest pushed out. Her face shape and features stay exactly as in the attached image.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera at her eye level; she is placed in the left third of the frame, open space of the place to her right; the camera stands outside, looking in at her through a large pane of clear glass — one edge of its frame shows at a side of the image and faint reflections lie on its surface, while she is inside the lit space beyond.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass hand bell on a turned wooden handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/sanfrancisco/steampunk-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sanfrancisco",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "sanfrancisco": {
+    "era": "now",
+    "place": "diving_bell",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "veye_chest",
+    "use": "",
+    "posture": "sit_chair",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "with_body",
+    "camera": "eye",
+    "right": "v_eye",
+    "left": "",
+    "legs": "",
+    "gaze": "camera",
+    "item": "rp_flight_attendant_bodysuit",
+    "expr": "calm",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "pastel",
+    "denier": "d80",
+    "event": "wear_uni_badge",
+    "hair": "one_side",
+    "light": "dappled",
+    "spot": "left_third",
+    "view": "glass",
+    "season": "spring",
+    "turn": "right",
+    "temper": {
+     "base": "bold",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "bold.ev.mishap",
+     "sit": "ev.mishap",
+     "lead": "base",
+     "gap": false,
+     "ko": "어깨 펴고 고개 젖혀 웃어넘김",
+     "en": "she has squared her shoulders and thrown her head back, laughing it off with her chest pushed out",
+     "expr": "laughing_open"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "b6b97c2c66bba8e98e0c8a43532aaeb957cbc8960ad19415edd75e3fa6802bfb",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 올리지 않고 sha256만 남김",
+  "ref_sha256": "78262e8f4ccb0ea723ab476f548924da311057a7167049f827678b4e060d57e6"
+ },
+ "execution": "city-sanfrancisco-steampunk-a17b",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "city-sanfrancisco-steampunk-a17b",
+  "image_sha256": "b6b97c2c66bba8e98e0c8a43532aaeb957cbc8960ad19415edd75e3fa6802bfb",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "대표컷과 같은 은백색 머리·얼굴·피부·체형을 유지",
+   "자연스럽게 이어진 팔 두 개와 손, 추가 팔다리 없음",
+   "장소의 황동·목재·가스등·유리로 스팀펑크 세계 표현",
+   "은밀한 부위 가림, 로고·워터마크·말풍선 없음",
+   "계획의 좌측 1/3 배치보다 중앙에 가깝다",
+   "명찰과 계기판에 작은 문자·숫자 유사 표식이 있다"
+  ],
+  "cause": "계획 COMPOSITION·GAZE·WARDROBE와 이미지 모델의 인물 중심 구도 및 참조 장식 유지가 어긋남. 원본 그대로 보존."
+ },
+ "acceptance": "사용자 2026-12-03 대표컷 6번 선택 및 이미지·도감 커밋·main 일반 반영 승인. 강제 push·기존 작업 삭제 제외. 노출검열 사유 임의 재생성 없음."
+}

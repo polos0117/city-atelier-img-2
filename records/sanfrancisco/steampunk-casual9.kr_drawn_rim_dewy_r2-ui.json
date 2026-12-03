@@ -1,0 +1,167 @@
+{
+ "atelier": "city",
+ "card": "sanfrancisco",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "steampunk",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "wear": "off_shoulder",
+   "acc": "choker"
+  },
+  "era": "now",
+  "place": "yacht_helm",
+  "ofam": "party",
+  "item": "pt_lace_mini",
+  "posture": "stand",
+  "support": "none",
+  "frame": "chest_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "eye",
+  "right": "prop",
+  "left": "out",
+  "use": "glass_sip",
+  "legs": "",
+  "gaze": "",
+  "turn": "left",
+  "time": "past_midnight",
+  "moment": "lipstick_fresh",
+  "season": "autumn",
+  "cityWeather": "clear_warm",
+  "hair": "twin_tails",
+  "color": "denim",
+  "situ": "strap",
+  "expr": "focused",
+  "preset": "raise_chest",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "bold",
+   "second": "nimble"
+  },
+  "reaction": {
+   "id": "nimble.stranger.2",
+   "sit": "stranger",
+   "lead": "second",
+   "gap": false,
+   "ko": "발끝에 무게 · 가뿐",
+   "en": "she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd",
+   "expr": "focused"
+  }
+ },
+ "file": "sanfrancisco_steampunk_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult American woman — the personification of San Francisco — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in San Francisco as her world knows it — a storybook gaslamp-fantasy city: gleaming brass, polished wood, glass, silk, lace and feathers, clockwork details, warm gaslight and soft white steam — clean, warm and storybook-bright, never sooty, rusty or grimy. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, airships or a skyline unless the place below names them. Wherever the place below sounds sooty, smoky, grimy or rusty, show it clean and gleaming instead.\n\nPlace: the brass helm of a steam yacht on a blue sea, the wheel in front of her and striped sails above\nSeason: autumn — September and October, the warmest weeks of the year, the fog thinning and the bay shining in clear sunlight.\nWeather: a clear, warm, still day — the fog gone, the bay glittering and the whole city out of doors in the sun.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair in two low, loose twin tails — same colour and length as the attached image.\nSmall moment: her lips glossy with freshly applied deep-red lipstick.\nOutfit: a fully lined lace mini dress with long sleeves and pointed heels — in denim blues and indigo, with white or cream as the only second colour; the outfit colour reads clearly at first glance; styled with worn slipping down off one shoulder and a thin velvet choker; right now — one strap — or one side of the neckline — has slipped down off her shoulder, baring that whole shoulder and the top of her arm; she leaves it as it is, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress of a storybook gaslamp city — the chosen outfit keeps its cut, cover and skin, but is made of cotton, fine wool, silk, lace and soft leather, with brass buttons, buckles and hooks, silk ribbons and laced boots, neat and clean.\nPOSTURE: standing.\nCOMPOSITION: a chest-up shot of her face, shoulders and expression; body turned three-quarters, her chest angled toward the left of the frame; head tilted slightly, her face turned a little toward the left of the frame; camera at her eye level; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 85mm-equivalent short-telephoto perspective from a suitable distance, with gentle background compression.\nRIGHT HAND: her own right hand is in PROP — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand stays outside the frame.\nPROP: with her own right hand she brings a thick pressed-glass tumbler to her lips; it is all she holds.\nREACTION: she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd. Her face shape and features stay exactly as in the attached image.\n\nFraming: a chest-up shot — the bottom edge crosses just below her bust; waist, hips and legs are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a polished brass hand bell on a turned wooden handle — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, hologram, digital display, touchscreen, bomber jacket, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, soot, grime, rust, coal smoke, sweat stains, photographic texture, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-03",
+ "record": "records/sanfrancisco/steampunk-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "sanfrancisco",
+  "out": "casual",
+  "world": "steampunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "sanfrancisco": {
+    "era": "now",
+    "place": "yacht_helm",
+    "ofam": "party",
+    "treeV": 2,
+    "prop": "",
+    "preset": "raise_chest",
+    "use": "glass_sip",
+    "posture": "stand",
+    "support": "none",
+    "frame": "chest_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "eye",
+    "right": "prop",
+    "left": "out",
+    "legs": "",
+    "gaze": "",
+    "item": "pt_lace_mini",
+    "expr": "focused",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "denim",
+    "ostyle": {
+     "wear": "off_shoulder",
+     "acc": "choker"
+    },
+    "situ": "strap",
+    "time": "past_midnight",
+    "hair": "twin_tails",
+    "season": "autumn",
+    "cityWeather": "clear_warm",
+    "turn": "left",
+    "moment": "lipstick_fresh",
+    "temper": {
+     "base": "bold",
+     "second": "nimble"
+    },
+    "reaction": {
+     "id": "nimble.stranger.2",
+     "sit": "stranger",
+     "lead": "second",
+     "gap": false,
+     "ko": "발끝에 무게 · 가뿐",
+     "en": "she is light on her feet, her weight on her toes and her shoulders loose, ready to slip through the crowd",
+     "expr": "focused"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "0363240586f73da7d17acbd84e7605841dafb9688d4d7e6dbd37dcbd18685fbe",
+  "webp": {
+   "quality": 90,
+   "method": 6,
+   "size": [
+    1024,
+    1536
+   ]
+  },
+  "note": "원본 PNG는 올리지 않고 sha256만 남김",
+  "ref_sha256": "78262e8f4ccb0ea723ab476f548924da311057a7167049f827678b4e060d57e6"
+ },
+ "execution": "city-sanfrancisco-steampunk-a17b",
+ "imported": "2026-12-03",
+ "qa": {
+  "reviewer": "city-sanfrancisco-steampunk-a17b",
+  "image_sha256": "0363240586f73da7d17acbd84e7605841dafb9688d4d7e6dbd37dcbd18685fbe",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "대표컷과 같은 은백색 머리·얼굴·피부·체형을 유지",
+   "자연스럽게 이어진 팔 두 개와 손, 추가 팔다리 없음",
+   "장소의 황동·목재·가스등·유리로 스팀펑크 세계 표현",
+   "은밀한 부위 가림, 로고·워터마크·말풍선 없음",
+   "가슴 위 구도보다 아래로 넓게 잡혔다"
+  ],
+  "cause": "계획 COMPOSITION·GAZE·WARDROBE와 이미지 모델의 인물 중심 구도 및 참조 장식 유지가 어긋남. 원본 그대로 보존."
+ },
+ "acceptance": "사용자 2026-12-03 대표컷 6번 선택 및 이미지·도감 커밋·main 일반 반영 승인. 강제 push·기존 작업 삭제 제외. 노출검열 사유 임의 재생성 없음."
+}
