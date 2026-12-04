@@ -1,0 +1,155 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "slot": "casual2",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "pattern": "lace"
+  },
+  "era": "now",
+  "place": "suite_balcony",
+  "ofam": "lingerie",
+  "item": "lg_garter_highwaist",
+  "posture": "stand",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "turn_side",
+  "camera": "high",
+  "right": "cheek",
+  "left": "hip",
+  "use": "",
+  "legs": "",
+  "gaze": "screen_left",
+  "turn": "right",
+  "time": "past_midnight",
+  "season": "summer",
+  "hair": "braid",
+  "light": "side",
+  "color": "earth",
+  "expr": "gentle",
+  "preset": "cheek_hip_waist",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "elegant.familiar.2",
+   "sit": "familiar",
+   "lead": "second",
+   "gap": false,
+   "ko": "긴 목 · 내린 어깨",
+   "en": "her neck is long and her shoulders lowered gracefully, every line of her posture poised",
+   "expr": "gentle"
+  }
+ },
+ "file": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+ "prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a hotel suite balcony high above the city at night — sheer curtains blowing out of the open glass door, a cushioned lounger and a glass railing\nSeason: summer — December to February, hot and humid, with frequent thunderstorms and short heat waves.\nTime of day: past midnight — the last lamps still burning and the streets nearly empty; warm pools of lamplight, soft shadow beyond.\nHair: her hair in a single loose braid over one shoulder — same colour and length as the attached image.\nLight direction: side light — the light falls from one side, the far side of her face in soft shadow.\nOutfit: a high-waisted garter lingerie set with a satin waistband and four suspender straps — in warm earth tones such as camel, olive, terracotta, chocolate or burgundy with delicate tone-on-tone lace panels; the outfit colour reads clearly at first glance, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing.\nCOMPOSITION: a waist-up shot of her head, torso and hands; body turned three-quarters, her chest angled toward the right of the frame; head turned so the tip of her nose points toward the right of the frame; camera slightly above, looking down at her; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right fingertips rest lightly on her cheek — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests on her hip — one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nREACTION: her neck is long and her shoulders lowered gracefully, every line of her posture poised. Her face shape and features stay exactly as in the attached image.\n\nFraming: a waist-up shot — the bottom edge crosses her waist; hips, legs and feet are out of frame.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/buenosaires/fantasy-casual2.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "buenosaires",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 2,
+  "scenes": {
+   "buenosaires": {
+    "era": "now",
+    "place": "suite_balcony",
+    "ofam": "lingerie",
+    "treeV": 2,
+    "prop": "",
+    "preset": "cheek_hip_waist",
+    "use": "",
+    "posture": "stand",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "high",
+    "right": "cheek",
+    "left": "hip",
+    "legs": "",
+    "gaze": "screen_left",
+    "item": "lg_garter_highwaist",
+    "expr": "gentle",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "earth",
+    "ostyle": {
+     "pattern": "lace"
+    },
+    "time": "past_midnight",
+    "hair": "braid",
+    "light": "side",
+    "season": "summer",
+    "turn": "right",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "elegant.familiar.2",
+     "sit": "familiar",
+     "lead": "second",
+     "gap": false,
+     "ko": "긴 목 · 내린 어깨",
+     "en": "her neck is long and her shoulders lowered gracefully, every line of her posture poised",
+     "expr": "gentle"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6cc019f45739d394d11eefaf10d2aa50badb61fdb5ba7cc4346582d64ae2072",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "58e7f4ae150cf0980c86e37d1a2c424dae5f1dd49d8c3ebdafebf5ca20c748b2",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 등록하지 않고 SHA-256만 기록, 완료 이미지 노출 사유 재생성 없음."
+ },
+ "execution": "city-buenosaires-fantasy-dc546",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "58e7f4ae150cf0980c86e37d1a2c424dae5f1dd49d8c3ebdafebf5ca20c748b2",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "팔·손의 이어짐과 수 확인. 보이는 손가락은 자연스러운 범위, 중복 팔다리 없음.",
+   "얼굴·피부 광택이 그린 얼굴·2D 붓칠 지시보다 강함.",
+   "허리 위 가터 의상과 볼·허리의 두 손 확인. 머리 길이와 장식이 기준 단발보다 길게 표현됨."
+  ],
+  "cause": "프롬프트의 얼굴 마감·구도·세부 의상 또는 세계 금지 요소를 완전히 따르지 않은 부분을 원본 그대로 기록."
+ },
+ "acceptance": "사용자 대표컷 3번 선택 및 일상컷 커밋·main 일반 push 사전 승인"
+}

@@ -1,0 +1,140 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "slot": "casual9",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "ribbed",
+   "pattern": "gradient"
+  },
+  "era": "now",
+  "place": "zipline",
+  "ofam": "active",
+  "item": "golf_wear",
+  "posture": "sit_harness",
+  "support": "none",
+  "frame": "environmental",
+  "body": "side",
+  "head": "with_body",
+  "camera": "low",
+  "right": "lines_both",
+  "left": "lines_both",
+  "use": "",
+  "legs": "harness_dangle",
+  "gaze": "screen_left",
+  "turn": "right",
+  "time": "night_out",
+  "season": "summer",
+  "spot": "low_small",
+  "color": "pastel",
+  "expr": "candid",
+  "preset": "harness_far",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "3:2",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": null
+ },
+ "file": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f_casual9.webp",
+ "prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one horizontal 3:2 image, 1536×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: a rope slide across a forested gorge, a thick rope stretching ahead and treetops far below\nSeason: summer — December to February, hot and humid, with frequent thunderstorms and short heat waves.\nTime of day: evening turning to night — the scene lit by its own lamps and windows under a dark sky; warm pools of lamplight, soft shadow beyond.\nOutfit: a fitted golf polo with a pleated mini skirt and a visor — in a soft pastel palette such as powder pink, baby blue, mint or lavender with a soft ombré fade into a deeper tone; the outfit colour reads clearly at first glance; styled with close-fitting ribbed fabric, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: seated in the flight harness high above the ground, her legs hanging free.\nCOMPOSITION: an environmental long shot, her complete figure and enough of the place around her; body in side profile, her face in profile too, not turned toward the camera, facing the left of the frame, so her own left side is toward the camera; camera slightly below, looking up at her; she is small in the lower part of the frame, the place rising above her.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nBOTH HANDS: both hands hold the lines above her shoulders.\nLEGS: legs hanging loose below the harness, ankles relaxed.\nGAZE: she looks toward the left of the frame.\nEXPRESSION: an unposed in-between expression, mouth caught mid-shape, brows natural.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/buenosaires/fantasy-casual9.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "buenosaires",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 9,
+  "scenes": {
+   "buenosaires": {
+    "era": "now",
+    "place": "zipline",
+    "ofam": "active",
+    "treeV": 2,
+    "prop": "",
+    "preset": "harness_far",
+    "use": "",
+    "posture": "sit_harness",
+    "support": "none",
+    "frame": "environmental",
+    "body": "side",
+    "head": "with_body",
+    "camera": "low",
+    "right": "lines_both",
+    "left": "lines_both",
+    "legs": "harness_dangle",
+    "gaze": "screen_left",
+    "item": "golf_wear",
+    "expr": "candid",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "3:2",
+    "unlocked": [],
+    "color": "pastel",
+    "ostyle": {
+     "material": "ribbed",
+     "pattern": "gradient"
+    },
+    "time": "night_out",
+    "spot": "low_small",
+    "season": "summer",
+    "turn": "right",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6cc019f45739d394d11eefaf10d2aa50badb61fdb5ba7cc4346582d64ae2072",
+  "size": [
+   1536,
+   1024
+  ],
+  "png_sha256": "ff0d27112049f0bf67896ff9ccba848f74feb37e363f785e77df645b576508f4",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 등록하지 않고 SHA-256만 기록, 완료 이미지 노출 사유 재생성 없음."
+ },
+ "execution": "city-buenosaires-fantasy-dc546",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "ff0d27112049f0bf67896ff9ccba848f74feb37e363f785e77df645b576508f4",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "팔·손의 이어짐과 수 확인. 보이는 손가락은 자연스러운 범위, 중복 팔다리 없음.",
+   "얼굴·피부 광택이 그린 얼굴·2D 붓칠 지시보다 강함.",
+   "짚라인 하네스와 양손 줄 잡기 확인. 주인공이 계획보다 크게 배치, 금지 목록의 썬바이저가 나타남."
+  ],
+  "cause": "프롬프트의 얼굴 마감·구도·세부 의상 또는 세계 금지 요소를 완전히 따르지 않은 부분을 원본 그대로 기록."
+ },
+ "acceptance": "사용자 대표컷 3번 선택 및 일상컷 커밋·main 일반 push 사전 승인"
+}

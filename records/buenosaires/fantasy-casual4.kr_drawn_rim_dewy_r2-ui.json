@@ -1,0 +1,146 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "slot": "casual4",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "acc": "bangles",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "isle_edge",
+  "ofam": "roleplay",
+  "item": "rp_teacher_cape_layer",
+  "posture": "sit_floor",
+  "support": "none",
+  "frame": "full_body",
+  "body": "front",
+  "head": "tilt",
+  "camera": "top",
+  "right": "floor_brace",
+  "left": "lap",
+  "use": "",
+  "legs": "legs_bent_side",
+  "gaze": "camera",
+  "turn": "left",
+  "time": "commute_pm",
+  "event": "wear_uni_badge",
+  "season": "autumn",
+  "spot": "left_third",
+  "depth": "deep",
+  "color": "neutral",
+  "expr": "flustered",
+  "preset": "floor_top",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold",
+   "action_level": "mostly active"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": null
+ },
+ "file": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+ "prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: the grassy edge of a floating island high in the sky — a sheer drop to a sea of clouds below, other islands drifting in the distance\nEVENT — the picture is about this instant, caught mid-way: her name badge has come unpinned and is hanging by one corner — she is pinning it back on, chin tucked to see what she is doing.\nSeason: autumn — March to May, mild and changeable, warm afternoons turning to cool nights and fog rising off the river.\nTime of day: the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street; the warm low sun rim-lighting her hair.\nOutfit: a teacher-inspired costume cut as a short fitted dress under a dramatic cape — reading glasses, a pleated detail and a book prop — in clean neutrals such as white, ivory, oatmeal or soft grey; the outfit colour reads clearly at first glance; styled with a few thin stacked bangles on one wrist, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nACTION: she is caught in the middle of the event, not posing for anyone — her whole body, both hands and her gaze do what the event needs; one clear, readable action. She does not look at or play to the camera unless the event makes her; no display stance — no wide-planted legs, cocked hip or arched back held for the viewer — her legs and weight move with the event, mid-step, braced, leaning or off balance. Her face shows what the event makes her feel.\nGAZE: her eyes are on whatever the event is about — what she reaches for, looks up at, catches or reacts to — never on the viewer; her face turns with them.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; camera directly above her, looking straight down; she is placed in the left third of the frame, open space of the place to her right; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nEXPRESSION: raised inner brows, wide unsettled eyes, mouth slightly open, faint blush across the cheeks and nose. Show it clearly — the feeling of the event reads at once in her brows, eyes and mouth.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/buenosaires/fantasy-casual4.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "buenosaires",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 4,
+  "scenes": {
+   "buenosaires": {
+    "era": "now",
+    "place": "isle_edge",
+    "ofam": "roleplay",
+    "treeV": 2,
+    "prop": "",
+    "preset": "floor_top",
+    "use": "",
+    "posture": "sit_floor",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front",
+    "head": "tilt",
+    "camera": "top",
+    "right": "floor_brace",
+    "left": "lap",
+    "legs": "legs_bent_side",
+    "gaze": "camera",
+    "item": "rp_teacher_cape_layer",
+    "expr": "flustered",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold",
+     "action_level": "mostly active"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "color": "neutral",
+    "ostyle": {
+     "acc": "bangles",
+     "pattern": "plain"
+    },
+    "event": "wear_uni_badge",
+    "time": "commute_pm",
+    "spot": "left_third",
+    "depth": "deep",
+    "season": "autumn",
+    "turn": "left",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": null,
+    "reactionWhy": "rate"
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6cc019f45739d394d11eefaf10d2aa50badb61fdb5ba7cc4346582d64ae2072",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "c3ab5b6b093f7e5df4f583560b45028eeeba6cc7f1b612339c2a4a73be2271fb",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 등록하지 않고 SHA-256만 기록, 완료 이미지 노출 사유 재생성 없음."
+ },
+ "execution": "city-buenosaires-fantasy-dc546",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "c3ab5b6b093f7e5df4f583560b45028eeeba6cc7f1b612339c2a4a73be2271fb",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "팔·손의 이어짐과 수 확인. 보이는 손가락은 자연스러운 범위, 중복 팔다리 없음.",
+   "얼굴·피부 광택이 그린 얼굴·2D 붓칠 지시보다 강함.",
+   "이름표를 다는 두 손과 떠 있는 섬 확인. 앉은 자세 대신 서 있음, 이름표에 작은 글자가 보임."
+  ],
+  "cause": "프롬프트의 얼굴 마감·구도·세부 의상 또는 세계 금지 요소를 완전히 따르지 않은 부분을 원본 그대로 기록."
+ },
+ "acceptance": "사용자 대표컷 3번 선택 및 일상컷 커밋·main 일반 push 사전 승인"
+}

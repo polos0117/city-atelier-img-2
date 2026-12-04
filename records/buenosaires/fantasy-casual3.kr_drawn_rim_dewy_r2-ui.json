@@ -1,0 +1,161 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "slot": "casual3",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "ostyle": {
+   "material": "textured_swim",
+   "acc": "shell_necklace",
+   "pattern": "plain"
+  },
+  "era": "now",
+  "place": "potion_lab",
+  "ofam": "swimwear",
+  "item": "sw_hw_ring_onepiece",
+  "posture": "reach_up",
+  "support": "none",
+  "frame": "three_quarter",
+  "body": "side",
+  "head": "over_shoulder",
+  "camera": "high",
+  "right": "reach_high",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "dawn",
+  "moment": "pencil_ear",
+  "season": "spring",
+  "light": "low_warm",
+  "spot": "right_third",
+  "depth": "deep",
+  "color": "vivid",
+  "expr": "heavy_lidded",
+  "preset": "shelf_high_look",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "1:1",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  },
+  "reaction": {
+   "id": "drowsy.camera.3",
+   "sit": "camera",
+   "lead": "base",
+   "gap": false,
+   "ko": "반쯤 감긴 눈으로 렌즈",
+   "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+   "expr": "heavy_lidded"
+  }
+ },
+ "file": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+ "prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one square 1:1 image, 1024×1024.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nPlace: an alchemist's potion workshop — a bubbling cauldron, shelves of glowing bottles and bundles of dried herbs hanging from the beams\nSeason: spring — but she is indoors: show the season only through a window or in her clothing; no blossoms, petals, falling leaves, snow or trees inside the room.\nTime of day: dawn — the first pale light before the city wakes, the last lamps still lit and the streets quiet.\nLight direction: a low warm light source near her — a lamp, a fire or a screen — glowing on her from below shoulder height.\nSmall moment: a pencil is tucked behind her ear.\nOutfit: a one-piece swimsuit with a large metal ring at the bust joining two angled panels — in one bright, saturated colour such as cherry red, cobalt blue, sunflower yellow or kelly green; the outfit colour reads clearly at first glance; styled with a textured crinkle swim fabric and a delicate shell necklace, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday dress, not regalia — the chosen outfit keeps its cut, cover and skin, but is made of hand-woven linen, silk, cotton and wool, with laced, tied or hooked closures, embroidered hems and soft leather shoes or boots; nothing synthetic, no zips, no printed logos.\nPOSTURE: standing close to a high shelf or line, reaching up to it.\nCOMPOSITION: a three-quarter shot from her head to just above the knees; body in side profile, facing the right of the frame, so her own right side is toward the camera; head turned back over her shoulder; camera slightly above, looking down at her; she is placed in the right third of the frame, open space of the place to her left; the space runs far back behind her, its lines receding into the distance.\nLens / perspective: 50mm-equivalent natural perspective with balanced proportions and modest depth compression.\nRIGHT HAND: her own right arm reaches up, the hand on the shelf or line above her head — her near arm, on the camera side; one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament.\nLEFT HAND: her own left hand rests naturally for the posture, relaxed and empty — her far arm, on the side away from the camera.\nREACTION: she blinks at the lens with heavy, half-closed eyes, her head drooping to one side. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/buenosaires/fantasy-casual3.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "buenosaires",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 3,
+  "scenes": {
+   "buenosaires": {
+    "era": "now",
+    "place": "potion_lab",
+    "ofam": "swimwear",
+    "treeV": 2,
+    "prop": "",
+    "preset": "shelf_high_look",
+    "use": "",
+    "posture": "reach_up",
+    "support": "none",
+    "frame": "three_quarter",
+    "body": "side",
+    "head": "over_shoulder",
+    "camera": "high",
+    "right": "reach_high",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "sw_hw_ring_onepiece",
+    "expr": "heavy_lidded",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "1:1",
+    "unlocked": [],
+    "color": "vivid",
+    "ostyle": {
+     "material": "textured_swim",
+     "acc": "shell_necklace",
+     "pattern": "plain"
+    },
+    "time": "dawn",
+    "light": "low_warm",
+    "spot": "right_third",
+    "depth": "deep",
+    "season": "spring",
+    "moment": "pencil_ear",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    },
+    "reaction": {
+     "id": "drowsy.camera.3",
+     "sit": "camera",
+     "lead": "base",
+     "gap": false,
+     "ko": "반쯤 감긴 눈으로 렌즈",
+     "en": "she blinks at the lens with heavy, half-closed eyes, her head drooping to one side",
+     "expr": "heavy_lidded"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6cc019f45739d394d11eefaf10d2aa50badb61fdb5ba7cc4346582d64ae2072",
+  "size": [
+   1254,
+   1254
+  ],
+  "png_sha256": "aac98b48b9a53527e96a0f9c5e53582f2798fd77dea0ba9d248321878a85c4f2",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 등록하지 않고 SHA-256만 기록, 완료 이미지 노출 사유 재생성 없음."
+ },
+ "execution": "city-buenosaires-fantasy-dc546",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "aac98b48b9a53527e96a0f9c5e53582f2798fd77dea0ba9d248321878a85c4f2",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "팔·손의 이어짐과 수 확인. 보이는 손가락은 자연스러운 범위, 중복 팔다리 없음.",
+   "얼굴·피부 광택이 그린 얼굴·2D 붓칠 지시보다 강함.",
+   "물약 공방과 링 원피스 수영복, 선반에 올린 팔 확인. 머리 길이가 길어지고 시선·몸 각도 일부 차이."
+  ],
+  "cause": "프롬프트의 얼굴 마감·구도·세부 의상 또는 세계 금지 요소를 완전히 따르지 않은 부분을 원본 그대로 기록."
+ },
+ "acceptance": "사용자 대표컷 3번 선택 및 일상컷 커밋·main 일반 push 사전 승인"
+}

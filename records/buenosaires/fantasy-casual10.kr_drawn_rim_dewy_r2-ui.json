@@ -1,0 +1,129 @@
+{
+ "atelier": "city",
+ "card": "buenosaires",
+ "slot": "casual10",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy_r2",
+ "styleVersion": "v2",
+ "ref": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+ "scene": {
+  "treeV": 2,
+  "time": "commute_pm",
+  "ofree": true,
+  "sfree": true,
+  "recent": [
+   "a narrow city alley with hanging signboards and wet pavement — holds a small ornate bandoneon of black lacquer inlaid in both hands in front of her",
+   "a tiny private balcony above a closed pastry bakery in her gaslamp river-port neighbourhood, with a polished wooden railing, amber glass lantern and a small ceramic plate — enjoying the last crescent pastry after a long evening, taking a quiet pause in the midnight air",
+   "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing",
+   "a bright dog café with wooden benches — seated on a chair",
+   "a night-train sleeper compartment with a narrow berth — eats from a bowl of hot food set on the table in front of her",
+   "a convention photo zone under ring lights — seated on a chair",
+   "inside a great clock tower — walking",
+   "a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke",
+   "strolling the Caminito — standing",
+   "a hotel suite balcony high above the city at night — standing",
+   "an alchemist's potion workshop — standing close to a high shelf or line",
+   "the grassy edge of a floating island high in the sky — sitting on the ground",
+   "a board-game café — standing",
+   "a late slice of pizza topped with chickpea fainá after the theatre on Corrientes — seated on a chair",
+   "an indoor ice rink — perched on a ledge or edge",
+   "a bath-house changing room of wooden lockers — standing",
+   "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+  ],
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": [],
+  "temper": {
+   "base": "drowsy",
+   "second": "elegant"
+  }
+ },
+ "file": "buenosaires_fantasy_kr_drawn_rim_dewy_r2_f_casual10.webp",
+ "prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a narrow city alley with hanging signboards and wet pavement — holds a small ornate bandoneon of black lacquer inlaid in both hands in front of her; a tiny private balcony above a closed pastry bakery in her gaslamp river-port neighbourhood, with a polished wooden railing, amber glass lantern and a small ceramic plate — enjoying the last crescent pastry after a long evening, taking a quiet pause in the midnight air; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing; a bright dog café with wooden benches — seated on a chair; a night-train sleeper compartment with a narrow berth — eats from a bowl of hot food set on the table in front of her; a convention photo zone under ring lights — seated on a chair; inside a great clock tower — walking; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; strolling the Caminito — standing; a hotel suite balcony high above the city at night — standing; an alchemist's potion workshop — standing close to a high shelf or line; the grassy edge of a floating island high in the sky — sitting on the ground; a board-game café — standing; a late slice of pizza topped with chickpea fainá after the theatre on Corrientes — seated on a chair; an indoor ice rink — perched on a ledge or edge; a bath-house changing room of wooden lockers — standing; a rope slide across a forested gorge — seated in the flight harness high above the ground.\nTemperament: languid, with a streak of elegant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: a quiet riverside reading terrace in Buenos Aires, pale timber benches beneath violet jacaranda branches, a low stone river wall and silver-brown water visible beyond, no skyline\nActivity: resting after work with an open cloth-bound poetry book on her lap, she has stopped at a passage and watches a single jacaranda petal settle on the page\nPose: seated at ease with her ankles crossed; her left forearm rests openly on her left thigh, left hand holding the lower edge of the book; her right elbow rests on the bench arm and her right hand hangs loosely beside the book, wrist relaxed; languid but with straight, elegant shoulders\nFraming: a seated full-body view from the front, at eye level, both hands, the open book and both shoes visible, the river forming a low horizontal band behind her\nTime of day (fixed): the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street — set your scene at this time.\nOutfit: a pale jade silk halter scarf joined at the throat, diagonally wrapped around her torso and fastened at one hip, paired with finely pleated calf-length culottes split open along the outer seams and a soft braided waist cord, open shoulders and midriff, handmade leather sandals (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack), worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+ "date": "2026-12-04",
+ "record": "records/buenosaires/fantasy-casual10.kr_drawn_rim_dewy_r2-ui.json",
+ "storage": {
+  "card": "buenosaires",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy_r2",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 10,
+  "scenes": {
+   "buenosaires": {
+    "treeV": 2,
+    "sfree": true,
+    "ofree": true,
+    "recent": [
+     "a narrow city alley with hanging signboards and wet pavement — holds a small ornate bandoneon of black lacquer inlaid in both hands in front of her",
+     "a tiny private balcony above a closed pastry bakery in her gaslamp river-port neighbourhood, with a polished wooden railing, amber glass lantern and a small ceramic plate — enjoying the last crescent pastry after a long evening, taking a quiet pause in the midnight air",
+     "a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing",
+     "a bright dog café with wooden benches — seated on a chair",
+     "a night-train sleeper compartment with a narrow berth — eats from a bowl of hot food set on the table in front of her",
+     "a convention photo zone under ring lights — seated on a chair",
+     "inside a great clock tower — walking",
+     "a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke",
+     "strolling the Caminito — standing",
+     "a hotel suite balcony high above the city at night — standing",
+     "an alchemist's potion workshop — standing close to a high shelf or line",
+     "the grassy edge of a floating island high in the sky — sitting on the ground",
+     "a board-game café — standing",
+     "a late slice of pizza topped with chickpea fainá after the theatre on Corrientes — seated on a chair",
+     "an indoor ice rink — perched on a ledge or edge",
+     "a bath-house changing room of wooden lockers — standing",
+     "a rope slide across a forested gorge — seated in the flight harness high above the ground"
+    ],
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "time": "commute_pm",
+    "temper": {
+     "base": "drowsy",
+     "second": "elegant"
+    }
+   }
+  }
+ },
+ "generation": {
+  "tool": "image_gen (GPT 세션)",
+  "endpoint": "images/edits",
+  "ref_sha256": "c6cc019f45739d394d11eefaf10d2aa50badb61fdb5ba7cc4346582d64ae2072",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "f729a5baa84c66f167f44014fb8a58724b0fd907552f0ffaa1a6bc66a4c47531",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "note": "원본 PNG는 등록하지 않고 SHA-256만 기록, 완료 이미지 노출 사유 재생성 없음.",
+  "free_prompt": "Use the attached image as the reference: the same adult Argentine woman — the personification of Buenos Aires — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Buenos Aires as her world knows it — a city of a Western myth-world: carved stone and pale wood, glowing painted patterns, silk, lantern-light and drifting spirit lights, blossoms with softly glowing petals. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, the moon or a skyline unless the place below names them.\n\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a narrow city alley with hanging signboards and wet pavement — holds a small ornate bandoneon of black lacquer inlaid in both hands in front of her; a tiny private balcony above a closed pastry bakery in her gaslamp river-port neighbourhood, with a polished wooden railing, amber glass lantern and a small ceramic plate — enjoying the last crescent pastry after a long evening, taking a quiet pause in the midnight air; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing; a bright dog café with wooden benches — seated on a chair; a night-train sleeper compartment with a narrow berth — eats from a bowl of hot food set on the table in front of her; a convention photo zone under ring lights — seated on a chair; inside a great clock tower — walking; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; strolling the Caminito — standing; a hotel suite balcony high above the city at night — standing; an alchemist's potion workshop — standing close to a high shelf or line; the grassy edge of a floating island high in the sky — sitting on the ground; a board-game café — standing; a late slice of pizza topped with chickpea fainá after the theatre on Corrientes — seated on a chair; an indoor ice rink — perched on a ledge or edge; a bath-house changing room of wooden lockers — standing; a rope slide across a forested gorge — seated in the flight harness high above the ground.\nTemperament: languid, with a streak of elegant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: a quiet riverside reading terrace in Buenos Aires, pale timber benches beneath violet jacaranda branches, a low stone river wall and silver-brown water visible beyond, no skyline\nActivity: resting after work with an open cloth-bound poetry book on her lap, she has stopped at a passage and watches a single jacaranda petal settle on the page\nPose: seated at ease with her ankles crossed; her left forearm rests openly on her left thigh, left hand holding the lower edge of the book; her right elbow rests on the bench arm and her right hand hangs loosely beside the book, wrist relaxed; languid but with straight, elegant shoulders\nFraming: a seated full-body view from the front, at eye level, both hands, the open book and both shoes visible, the river forming a low horizontal band behind her\nTime of day (fixed): the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street — set your scene at this time.\nOutfit: a pale jade silk halter scarf joined at the throat, diagonally wrapped around her torso and fastened at one hip, paired with finely pleated calf-length culottes split open along the outer seams and a soft braided waist cord, open shoulders and midriff, handmade leather sandals (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack), worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a small ornate bandoneon of black lacquer inlaid with mother-of-pearl — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nAvoid: Nothing from our present day in her world: smartphone, mobile phone, plastic, LED screen, neon sign, neon, laptop, headphones, earbuds, sneakers, hoodie, jeans, hologram, billboard, car, machinery, denim, bomber jacket, cowboy hat, sweatpants, leggings, baseball cap, tracksuit, jogger, track pants, windbreaker, fleece, bodycon, broadcast tower, TV tower, observation tower, skyscraper, Chinese-style palace, Great Wall, yellow-glazed roof tiles, sunglasses, bucket hat, beanie, sun visor, acetate.",
+  "free_design": "FREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from her city — its food, festivals, transport, landmarks, weather and neighbourhood life — and her own traits, and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: a narrow city alley with hanging signboards and wet pavement — holds a small ornate bandoneon of black lacquer inlaid in both hands in front of her; a tiny private balcony above a closed pastry bakery in her gaslamp river-port neighbourhood, with a polished wooden railing, amber glass lantern and a small ceramic plate — enjoying the last crescent pastry after a long evening, taking a quiet pause in the midnight air; a snowy mountain-lodge terrace with a wooden railing and benches above a winter valley — standing; a bright dog café with wooden benches — seated on a chair; a night-train sleeper compartment with a narrow berth — eats from a bowl of hot food set on the table in front of her; a convention photo zone under ring lights — seated on a chair; inside a great clock tower — walking; a deep indoor diving pool with a large glass observation window set into its side wall — swimming breaststroke; strolling the Caminito — standing; a hotel suite balcony high above the city at night — standing; an alchemist's potion workshop — standing close to a high shelf or line; the grassy edge of a floating island high in the sky — sitting on the ground; a board-game café — standing; a late slice of pizza topped with chickpea fainá after the theatre on Corrientes — seated on a chair; an indoor ice rink — perched on a ledge or edge; a bath-house changing room of wooden lockers — standing; a rope slide across a forested gorge — seated in the flight harness high above the ground.\nTemperament: languid, with a streak of elegant — show it through one clear body action (posture, a big move or what her hands do), not only her face.\nPlace: a quiet riverside reading terrace in Buenos Aires, pale timber benches beneath violet jacaranda branches, a low stone river wall and silver-brown water visible beyond, no skyline\nActivity: resting after work with an open cloth-bound poetry book on her lap, she has stopped at a passage and watches a single jacaranda petal settle on the page\nPose: seated at ease with her ankles crossed; her left forearm rests openly on her left thigh, left hand holding the lower edge of the book; her right elbow rests on the bench arm and her right hand hangs loosely beside the book, wrist relaxed; languid but with straight, elegant shoulders\nFraming: a seated full-body view from the front, at eye level, both hands, the open book and both shoes visible, the river forming a low horizontal band behind her\nTime of day (fixed): the evening rush after work — the warm low sun sinking into dusk and lamps coming on along the street — set your scene at this time.\nOutfit: a pale jade silk halter scarf joined at the throat, diagonally wrapped around her torso and fastened at one hip, paired with finely pleated calf-length culottes split open along the outer seams and a soft braided waist cord, open shoulders and midriff, handmade leather sandals (a revealing, fashionable outfit that is not in our outfit catalog — outfit-catalog.md in this pack), worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\n"
+ },
+ "execution": "city-buenosaires-fantasy-dc546",
+ "imported": "2026-12-04",
+ "qa": {
+  "reviewer": "gpt",
+  "image_sha256": "f729a5baa84c66f167f44014fb8a58724b0fd907552f0ffaa1a6bc66a4c47531",
+  "passed": false,
+  "anatomy": "ok",
+  "observations": [
+   "팔·손의 이어짐과 수 확인. 보이는 손가락은 자연스러운 범위, 중복 팔다리 없음.",
+   "얼굴·피부 광택이 그린 얼굴·2D 붓칠 지시보다 강함.",
+   "강가 독서와 책 위 꽃잎 확인. 지정한 큐롯 대신 치마 형태, 책보다 카메라를 향한 시선."
+  ],
+  "cause": "프롬프트의 얼굴 마감·구도·세부 의상 또는 세계 금지 요소를 완전히 따르지 않은 부분을 원본 그대로 기록."
+ },
+ "acceptance": "사용자 대표컷 3번 선택 및 일상컷 커밋·main 일반 push 사전 승인"
+}
