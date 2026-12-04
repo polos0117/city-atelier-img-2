@@ -1,0 +1,164 @@
+{
+  "atelier": "city",
+  "card": "capetown",
+  "slot": "casual6",
+  "treeV": 2,
+  "world": "cyberpunk",
+  "style": "kr_drawn_rim_dewy_r2",
+  "styleVersion": "v2",
+  "ref": "capetown_cyberpunk_kr_drawn_rim_dewy_r2_f.webp",
+  "scene": {
+    "treeV": 2,
+    "ostyle": {
+      "acc": "newsboy_cap"
+    },
+    "era": "now",
+    "place": "street_alley",
+    "ofam": "retro",
+    "item": "flapper",
+    "posture": "step_up",
+    "support": "none",
+    "frame": "full_body",
+    "body": "front_3q",
+    "head": "turn_side",
+    "camera": "low",
+    "right": "hip",
+    "left": "natural",
+    "use": "",
+    "legs": "",
+    "gaze": "horizon",
+    "turn": "left",
+    "time": "commute_am",
+    "moment": "balloon_string",
+    "season": "spring",
+    "cityWeather": "southeaster",
+    "hair": "hat",
+    "view": "foreground",
+    "color": "deep",
+    "expr": "serious",
+    "preset": "step_pause",
+    "prop": "",
+    "axes": {
+      "overall_intensity": "strong",
+      "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "temper": {
+      "base": "fiery",
+      "second": "wary"
+    },
+    "reaction": {
+      "id": "fiery.stranger.1+wary.accent",
+      "sit": "stranger",
+      "lead": "base",
+      "gap": false,
+      "ko": "돌아서서 손가락으로 따짐 · 가방끈 옆구리에 꽉",
+      "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand clamps her bag strap tight to her side",
+      "expr": "mildly_annoyed"
+    }
+  },
+  "file": "capetown_cyberpunk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+  "prompt": "Use the attached image as the reference: the same adult South African woman — the personification of Cape Town — seen off duty in her everyday life. Keep her face, eye colour, hair colour, skin tone and body exactly; change only her clothes, pose and place. Do not reuse earlier conversation images.\n\nOutput: one vertical 2:3 image, 1024×1536.\n\nFace: exactly the attached image's face — the same short midface and face length-to-width ratio; the camera angle, pose, bangs or a headpiece never make her face look longer or her jaw heavier.\n\nStyle: Korean MMORPG character artwork. A painterly face with naturally observed facial anatomy, subtle eyelid structure, and soft, realistic shading across the nose and cheeks. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nShe is strikingly beautiful and refined — harmonious features, clear luminous skin, graceful posture — while her own face stays distinct: her face shape, eyes, brows, nose and lips follow the attached image, not a generic pretty face.\n\nWorld: an ordinary day in Cape Town as her world knows it — a far-future city two centuries from now: sleek curved architecture, smart glowing materials, holographic interfaces, layered levels of the city and quiet flying vehicles; even an everyday place is rebuilt in that future, not today's Cape Town with neon added. This is her world's own everyday life, not our present day: every made thing around her — tools, cups, lamps, signs, vehicles, money and devices — is made the way her world makes them.\nLet the place itself carry this world through its materials, fittings and objects; do not add the city's landmarks, towers, giant holograms or a skyline unless the place below names them.\n\nPlace: a narrow city alley with hanging signboards and wet pavement\nSeason: spring — September to November, the south-easter returning, the days warming and whales passing close along the coast.\nWeather: the Cape Doctor blowing — a strong, dry south-easter under a clear sky, hair and hems whipping and the air washed clean.\nTime of day: the morning rush hour — low clean sunlight and the city's crowd hurrying to work; fresh low sunlight, long cool shadows.\nHair: a casual hat, cap or hood that suits the outfit, her hair showing beneath it — same colour and length as the attached image.\nSmall moment: a balloon string is looped around her wrist, the balloon floating out of frame above.\nOutfit: a 1920s flapper fringe dress with a dropped waist and a beaded headband — in deep dark tones such as midnight navy, pine green, oxblood or aubergine; the outfit colour reads clearly at first glance; styled with a tweed newsboy cap, worn with maximal styling presence — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing, following her own figure exactly as in the attached image — her build and proportions unchanged; intimate areas covered.\nHer clothes are her world's everyday techwear — the chosen outfit keeps its cut, cover and skin, but is made of technical fabrics with reflective panels, glowing seam lines, magnetic clasps and chunky-soled boots.\nPOSTURE: standing with one foot up on a step, the other leg straight.\nCOMPOSITION: a full-body shot, her complete head, hands and feet inside the frame with restrained margins; body turned three-quarters, her chest angled toward the left of the frame; head turned so the tip of her nose points toward the left of the frame; camera slightly below, looking up at her; a soft out-of-focus object of the place sits in the near foreground at one edge of the frame; her head and body angles are set by this line, not taken from the attached image.\nLens / perspective: 35mm-equivalent environmental perspective balancing the woman and the setting with moderate depth.\nREACTION: she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand clamps her bag strap tight to her side. Each arm is one unbroken arm from shoulder to hand, its forearm never hidden by a sleeve, bow or ornament. Her face shape and features stay exactly as in the attached image.\n\nLeave behind everything she wears in the attached image — no crown, tiara, helmet, feathers, headpiece, hairpins from it, armour or regalia — and leave behind the object she holds in it; her hair is styled for the everyday outfit, with at most one small accessory.\n\nSIGNATURE ACCESSORY: her world's signature object — a slim chrome signal baton unfurling a banner of glowing light that flashes bright warning colours — appears only as one small accessory shaped after it (a charm, brooch, pendant or hair ornament) or set down beside her in the scene; she does not hold it unless PROP names it.\n\nLight: the place's own light, lit and coloured the way this style renders light and skin.\n\nOne figure in focus, natural hands with five fingers, any background people adults, no text, numbers, logo or watermark. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.",
+  "date": "2026-12-04",
+  "record": "records/capetown/cyberpunk-casual6.kr_drawn_rim_dewy_r2-ui.json",
+  "storage": {
+    "card": "capetown",
+    "out": "casual",
+    "world": "cyberpunk",
+    "style": "kr_drawn_rim_dewy_r2",
+    "notes": {},
+    "looks": {},
+    "shots": {},
+    "walked": {},
+    "casualN": 6,
+    "scenes": {
+      "capetown": {
+        "era": "now",
+        "place": "street_alley",
+        "ofam": "retro",
+        "treeV": 2,
+        "prop": "",
+        "preset": "step_pause",
+        "use": "",
+        "posture": "step_up",
+        "support": "none",
+        "frame": "full_body",
+        "body": "front_3q",
+        "head": "turn_side",
+        "camera": "low",
+        "right": "hip",
+        "left": "natural",
+        "legs": "",
+        "gaze": "horizon",
+        "item": "flapper",
+        "expr": "serious",
+        "axes": {
+          "overall_intensity": "strong",
+          "skin_exposure": "bold"
+        },
+        "aspect": "2:3",
+        "unlocked": [],
+        "color": "deep",
+        "ostyle": {
+          "acc": "newsboy_cap"
+        },
+        "time": "commute_am",
+        "hair": "hat",
+        "view": "foreground",
+        "season": "spring",
+        "cityWeather": "southeaster",
+        "turn": "left",
+        "moment": "balloon_string",
+        "temper": {
+          "base": "fiery",
+          "second": "wary"
+        },
+        "reaction": {
+          "id": "fiery.stranger.1+wary.accent",
+          "sit": "stranger",
+          "lead": "base",
+          "gap": false,
+          "ko": "돌아서서 손가락으로 따짐 · 가방끈 옆구리에 꽉",
+          "en": "she has rounded on someone just out of frame, her right hand jabbing a finger at them, her shoulders pushed forward; her left hand clamps her bag strap tight to her side",
+          "expr": "mildly_annoyed"
+        }
+      }
+    }
+  },
+  "generation": {
+    "tool": "image_gen (GPT session)",
+    "endpoint": "images/edits",
+    "size": [
+      1024,
+      1536
+    ],
+    "png_sha256": "43ee3755d0bb633962df12f8937dc440a1fde6c66325ba6ea1940dcf2c7aa967",
+    "webp": {
+      "quality": 90,
+      "method": 6
+    },
+    "note": "Original PNG not committed; SHA256 retained.",
+    "retries": [
+      {
+        "n": 1,
+        "exposure": "bold",
+        "result": "ok",
+        "png_sha256": "43ee3755d0bb633962df12f8937dc440a1fde6c66325ba6ea1940dcf2c7aa967"
+      }
+    ],
+    "ref_sha256": "b4fece956da2b2bed41c2182bc50f7f998436d82c5e2b646d677b2217356a59d"
+  },
+  "execution": "city-capetown-cyberpunk-0acc",
+  "imported": "2026-12-04",
+  "qa": {
+    "reviewer": "gpt",
+    "image_sha256": "43ee3755d0bb633962df12f8937dc440a1fde6c66325ba6ea1940dcf2c7aa967",
+    "passed": true,
+    "anatomy": "ok",
+    "observations": [
+      "Fringed flapper outfit with bag strap gripped in one hand and pointing gesture in the other; both feet visible."
+    ]
+  },
+  "acceptance": "User selected sheet 7; authorized image and catalogue commits and ordinary main push. No regeneration for exposure."
+}
